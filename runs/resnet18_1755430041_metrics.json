@@ -1,0 +1,22 @@
+{
+  "classes": [
+    "AN",
+    "DI",
+    "FE",
+    "HA",
+    "NE",
+    "SA",
+    "SU"
+  ],
+  "test_metrics": {
+    "accuracy": 0.8079710144927537,
+    "precision_macro": 0.8125186660029866,
+    "recall_macro": 0.8087301587301586,
+    "f1_macro": 0.80650937528514,
+    "auc_ovr": 0.9719823334230113
+  },
+  "model": "resnet18",
+  "epochs": 5,
+  "batch_size": 16,
+  "img_size": 224
+}

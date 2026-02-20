@@ -1,0 +1,22 @@
+{
+  "classes": [
+    "AN",
+    "DI",
+    "FE",
+    "HA",
+    "NE",
+    "SA",
+    "SU"
+  ],
+  "test_metrics": {
+    "accuracy": 0.8768115942028986,
+    "precision_macro": 0.884435433091648,
+    "recall_macro": 0.8773809523809523,
+    "f1_macro": 0.8747766148272582,
+    "auc_ovr": 0.9864821540669
+  },
+  "model": "densenet121",
+  "epochs": 5,
+  "batch_size": 16,
+  "img_size": 224
+}

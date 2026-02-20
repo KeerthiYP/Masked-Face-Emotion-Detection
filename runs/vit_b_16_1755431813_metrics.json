@@ -1,0 +1,22 @@
+{
+  "classes": [
+    "AN",
+    "DI",
+    "FE",
+    "HA",
+    "NE",
+    "SA",
+    "SU"
+  ],
+  "test_metrics": {
+    "accuracy": 0.13043478260869565,
+    "precision_macro": 0.018633540372670808,
+    "recall_macro": 0.14285714285714285,
+    "f1_macro": 0.03296703296703297,
+    "auc_ovr": 0.48199320688727465
+  },
+  "model": "vit_b_16",
+  "epochs": 5,
+  "batch_size": 16,
+  "img_size": 224
+}

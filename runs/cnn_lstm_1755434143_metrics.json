@@ -1,0 +1,22 @@
+{
+  "classes": [
+    "AN",
+    "DI",
+    "FE",
+    "HA",
+    "NE",
+    "SA",
+    "SU"
+  ],
+  "test_metrics": {
+    "accuracy": 0.20652173913043478,
+    "precision_macro": 0.10905116918003063,
+    "recall_macro": 0.21349206349206348,
+    "f1_macro": 0.13286985767605922,
+    "auc_ovr": 0.6204692964756523
+  },
+  "model": "cnn_lstm",
+  "epochs": 5,
+  "batch_size": 16,
+  "img_size": 224
+}
